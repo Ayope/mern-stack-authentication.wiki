@@ -1,4 +1,4 @@
-# Steps to be done when you clone :
+# Steps to be done when you clone
 
 **- Be sure you're on the "./" directory**
 1. npm install
@@ -14,3 +14,8 @@
 
 **- Be sure you're on the "./api" directory**
 - npm test
+
+# How to run docker : 
+
+**- Be sure you're on the "./" directory**
+- docker-compose up --build
